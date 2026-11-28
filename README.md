@@ -49,4 +49,6 @@ streamlit run app.py
 
 Try the application here:
 https://numberplaterecognition-rgld8pqxbzs4earcjeshlt.streamlit.app/
+
+
 **Note:** For better recognition accuracy, upload a clear, high-resolution vehicle image with the number plate fully visible. Adjust the confidence threshold as needed to improve detection results.
