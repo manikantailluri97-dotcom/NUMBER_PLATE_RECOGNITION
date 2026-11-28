@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# YOLO model weights
+models/*.pt
+!models/README.md
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated images
+saved_images/*
+!saved_images/.gitkeep
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/
