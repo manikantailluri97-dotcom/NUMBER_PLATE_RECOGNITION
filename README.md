@@ -34,6 +34,8 @@ ANPR_Project/
 
 ## Setup & Running
 
+**Download the trained YOLO model:** [best.pt – Google Drive](https://drive.google.com/file/d/1zSddDwjsqYBOBAhB_1QA7YRDMi9-g-Zi/view?usp=sharing)
+
 1. Place your trained YOLO model weights at `ANPR_Project/models/best.pt` (or upload `best.pt` directly inside the **Number Plate Recognition** page).
 2. Run the Streamlit application from inside `ANPR_Project/`:
 
@@ -41,3 +43,4 @@ ANPR_Project/
 cd ANPR_Project
 streamlit run app.py
 ```
+
