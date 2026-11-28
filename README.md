@@ -44,3 +44,9 @@ cd ANPR_Project
 streamlit run app.py
 ```
 
+
+## 🌐 Live Demo
+
+Try the application here:
+https://numberplaterecognition-rgld8pqxbzs4earcjeshlt.streamlit.app/
+
